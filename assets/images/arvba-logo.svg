@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="The ARVBA Emblem">
+  <rect width="64" height="64" rx="14" fill="#183225"/>
+  <!-- Rising Sun Arc -->
+  <path d="M35 28C37.5 23.5 43 22 47.5 24.5" stroke="#E5A04E" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- Rustic Cross -->
+  <path d="M23 11V33" stroke="#D47E38" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M16.5 18.5H29.5" stroke="#D47E38" stroke-width="3" stroke-linecap="round"/>
+  <!-- Warm Valley Ridge -->
+  <path d="M9 36C17 29.5 25 27.5 32 32.5C39 37.5 46 33.5 55 27" stroke="#E08B3E" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- Sweeping Arkansas River Ribbon -->
+  <path d="M11 45.5C21 40 31 41 40 44.5C46 46.8 51 45.5 55 42.5" stroke="#5EB0D8" stroke-width="3.4" stroke-linecap="round"/>
+  <path d="M17 51.5C26 48 36 49 47 51.5" stroke="#8BC8E6" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+</svg>
